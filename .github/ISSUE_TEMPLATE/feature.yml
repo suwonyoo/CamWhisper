@@ -1,0 +1,13 @@
+name: Feature request
+description: Suggest an improvement to the speaking experience.
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: In what situation would this help?
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: How should CamWhisper behave?

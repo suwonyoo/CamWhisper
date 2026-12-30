@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="312" viewBox="0 0 1280 312" font-family="Plex, IBM Plex Sans, Arial, sans-serif">
+<title>CamWhisper · Find the word without looking away</title>
+<desc>The speaker pauses at “the ability to bounce back”. Beside the camera, CamWhisper suggests resilience and explains it as “recover quickly”.</desc>
+<defs>
+  <linearGradient id="sky" x2="100%" y2="70%"><stop stop-color="#211e45"/><stop offset=".52" stop-color="#6a579e"/><stop offset="1" stop-color="#d6a5c6"/></linearGradient>
+  <radialGradient id="lens" cx=".27" cy=".2"><stop stop-color="#708cc3"/><stop offset="1" stop-color="#151523"/></radialGradient>
+</defs>
+<rect width="1280" height="312" fill="url(#sky)"/>
+<path fill="#e7bddc" opacity=".32" d="M490 312L780 0H1280V312Z"/>
+<path fill="#ffc9c0" d="M938 312Q1170 246 1280 180V312Z"/>
+<rect width="1280" height="71" fill="#120d2455"/>
+<path fill="#070709" d="M0 0H1280V18H781Q770 18 770 29V53Q770 72 750 72H530Q510 72 510 53V29Q510 18 499 18H0Z"/>
+<circle cx="640" cy="44" r="14" fill="url(#lens)" stroke="#323040" stroke-width="1.4"/><circle cx="640" cy="44" r="7" fill="#040417"/><circle cx="637" cy="39" r="2" fill="#aab9e7"/><circle cx="668" cy="44" r="3" fill="#7ef9b3"/>
+<path fill="#0d0d11" d="M114 18H494V100Q494 116 478 116H130Q114 116 114 100ZM786 18H1166V100Q1166 116 1150 116H802Q786 116 786 100Z"/>
+<path fill="#211f2b" d="M786 18H976V116H802Q786 116 786 100Z"/>
+<path d="M304 40V94M976 40V94" stroke="#35343e" stroke-width="1.5"/>
+<rect x="863" y="111" width="36" height="3" rx="1.5" fill="#c5aeff"/>
+<g text-anchor="middle">
+  <g class="term0" font-weight="400"><text x="209" y="60" font-size="25" fill="#f8f8fb">grit</text><text x="209" y="91" font-size="21" fill="#cbcbd7">keep trying</text></g>
+  <g class="term1" font-weight="400"><text x="399" y="60" font-size="25" fill="#f8f8fb">adaptability</text><text x="399" y="91" font-size="21" fill="#cbcbd7">handle change</text></g>
+  <g class="term2" font-weight="600"><text x="881" y="60" font-size="25" fill="#c5aeff">resilience</text><text x="881" y="91" font-size="21" fill="#fff">recover quickly</text></g>
+  <g class="term3" font-weight="400"><text x="1071" y="60" font-size="25" fill="#f8f8fb">resolve</text><text x="1071" y="91" font-size="21" fill="#cbcbd7">stick to a goal</text></g>
+</g>
+<rect x="114" y="125" width="1052" height="123" rx="20" fill="#0d0d11"/>
+<path stroke="#c5aeff" stroke-width="4" stroke-linecap="round" d="M146 183V195M155 177V201M164 180V198M173 171V207M182 179V199M191 185V193"/>
+<text x="218" y="170" fill="#c9c8cf" font-size="22">I’d say it’s, uh…</text>
+<text x="218" y="218" fill="#f9f8fb" font-weight="600" font-size="34">The ability to bounce back…</text>
+<style>
+@media (prefers-reduced-motion:no-preference) {
+  .term0,.term1,.term2,.term3 {animation:reveal 5.5s infinite}
+  .term1 {animation-delay:.055s}
+  .term3 {animation-delay:.11s}
+  .term0 {animation-delay:.165s}
+  @keyframes reveal {0%,75%,100% {opacity:1} 79%,94% {opacity:0}}
+}
+</style>
+</svg>
